@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StreamLog</string>
+    <string name="nav_history">Watch Log</string>
+    <string name="nav_setup">Auto-Capture</string>
+    <string name="hero_title">Automatic OTT Watch Log</string>
+    <string name="hero_subtitle">Zero credentials. Reads playback metadata and player titles automatically on your device.</string>
+    <string name="search_placeholder">Search watched shows, movies, platforms…</string>
+    <string name="filter_all">All</string>
+    <string name="empty_history_title">Waiting for OTT playback</string>
+    <string name="empty_history_subtitle">Enable Notification Access or Accessibility Service in Auto-Capture, then play any video in Netflix, YouTube, Prime Video, or another OTT app.</string>
+    <string name="action_open_setup">Configure Auto-Capture</string>
+    <string name="setup_title">Automatic Device Capture</string>
+    <string name="setup_subtitle">Grant system access once so StreamLog reads OTT watch history automatically without credentials or manual entry.</string>
+    <string name="notification_listener_label">StreamLog Media Listener</string>
+    <string name="accessibility_service_label">StreamLog OTT Watch Reader</string>
+    <string name="accessibility_service_description">Reads currently playing video titles, episode names, and player timestamps from supported OTT apps to record your watch history locally on-device. No data leaves your device.</string>
+</resources>
